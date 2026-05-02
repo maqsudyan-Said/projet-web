@@ -1,8 +1,49 @@
-<script type="module" src="js/main.js"></script>
-<h1>BAKI</h1>
-<button id="startBtn">Commencer</button>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>BAKI le guerrier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<p id="text"></p>
-<div id="choices"></div>
+    <div id="startScreen">
+        <img src="images/interface.jpg" id="startImage" alt="Image de démarrage">
+        <h1>BAKI le guerrier</h1>
+        <h2>Avant de commencer…</h2>
+        <label for="playerNameInput">Ton nom :</label>
+        <input type="text" id="playerNameInput" placeholder="Entre ton nom">
+        <button id="startBtn">Commencer l'histoire</button>
+    </div>
 
-<script type="module" src="js/main.js"></script>
+    <div id="game" style="display:none;"> 
+        <h1>BAKI le guerrier</h1>
+        
+        <div id="playerInfo"></div>
+
+        <img id="sceneImage" alt="Illustration de la scène" style="max-width:100%;">
+        
+        <div id="story"></div>
+        <div id="status"></div>
+
+        <div id="choices">
+            <button class="choiceBtn" onclick="handleChoice(1)">Choix 1</button>
+            <button class="choiceBtn" onclick="handleChoice(2)">Choix 2</button>
+            <button class="choiceBtn" onclick="handleChoice(3)">Choix 3</button>
+        </div>
+
+        <div id="actions">
+            <button id="saveBtn">Sauvegarder</button>
+            <button id="resetBtn">Nouvelle partie</button>
+        </div>
+    </div>
+
+    <template id="playerTemplate">
+        <p style="font-weight: bold; color: #d10000;">
+            Guerrier actuel : <span class="name-slot"></span>
+        </p>
+    </template>
+
+    <script type="module" src="js/modules/main.js"></script>
+</body>
+</html>

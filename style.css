@@ -1,0 +1,42 @@
+/* Le corps de la page */
+body {
+    background-color: #2b2d42; /* Un bleu ardoise */
+    color: #edf2f4;           /* Un blanc cassé */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 40px;        /* Espace en haut de la page */
+}
+
+/* L'image de ton histoire */
+#sceneImage {
+
+    max-width: 100%;          /* Ne dépasse pas de l'écran */
+    height: auto;             /* Garde les bonnes proportions */
+    border: 3px solid #8d99ae; /* Un cadre gris métal autour de l'image */
+    margin: 20px auto;        /* 20px d'espace et centré */
+
+}
+
+/* Tes boutons de choix */
+button {
+    padding: 12px 25px;       /* Boutons larges */
+    margin: 10px;             /* Espace entre les boutons */
+    cursor: pointer;          /* main qui apprait au survol */
+    background-color: #52796f; /* Un vert kaki militaire qui va bien avec mon histoire */
+    color: white;             /* Texte du bouton en blanc */
+    border: none;             /* On enlève le bord moche par défaut */
+    border-radius: 5px;       /* On arrondit un peu les coins */
+    font-size: 18px;          /* Taille du texte dans le bouton */
+}
+
+/* Quand on passe la souris sur le bouton */
+button:hover {
+    background-color: #e94560; /* Le bouton devient rouge vif quand on le survole */
+}
+
+/* Le texte de l'histoire */
+#story {
+    font-size: 20px;          /* Taille du texte */
+    margin: 20px;
+    line-height: 1.5;         /* Espace entre les lignes*/
+}
